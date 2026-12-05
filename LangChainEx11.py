@@ -4,7 +4,7 @@ import sys #to come out of the program if no API key is found
 from dotenv import load_dotenv #to load environment variables(env) to .env file
 from langchain_google_genai import ChatGoogleGenerativeAI #to use the Google Gemini API, ChatGoogleGenerativeAI(library) under Langchain(langchain_google_genai)
 
-load_dotenv() #to load the environment variables from the .env file
+load_dotenv() ##to load the environment variables from the .env file
 
 api_key = os.getenv("GEMINI_API_KEY") #to get the value of GEMINI_API_KEY from the environment variables
 
