@@ -19,7 +19,7 @@ model = ChatGoogleGenerativeAI(
     timeout=60,
 )
 
-#Calling the model's invoke method with a prompt to get a response from the model. The prompt is "In one sentence, what is a kirana shop?". The response is stored in the variable reply, and then the text of the response is printed to the console.
+#To call a Model(llm or AI)- Calling the model's invoke method with a prompt to get a response from the model. The prompt is "In one sentence, what is a kirana shop?". The response is stored in the variable reply, and then the text of the response is printed to the console.
 reply = model.invoke("In one sentence, what is a kirana shop?")
 
 print(reply.text)  #to print the exact text of the response from the model excluding any additional information or metadata.
